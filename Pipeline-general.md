@@ -313,14 +313,10 @@ QTLTNTLASIFGIVVEAGRARSLMNSPTITKQVNIAGSTVLAHSVCKVREHHTTPT*
 ### 7.2 Búsqueda de secuencias homólogas  
 La anotación de los transcritos incluye la búsqueda por homología en la base de datos **SwissProt dtabase/UniProtKB** mediante **BLAST+**. Para ello, debemos descargar la base de datos `uniprot_sprot.pep.gz`:  
 
-#### 7.2.1 Descarga de la base de datos
+#### 7.2.1 Descarga de la base de datos  
+Lanzamos el siguiente comando para realizar la descarga automáticamente (intrucciones seguidas por el github de trinotate https://github.com/Trinotate/Trinotate.github.io/blob/master/index.asciidoc):  
 ```{bash}
-wget https://data.broadinstitute.org/Trinity/Trinotate_v3_RESOURCES/uniprot_sprot.pep.gz
-wget https://data.broadinstitute.org/Trinity/Trinotate_v3_RESOURCES/Pfam-A.hmm.gz
-gunzip uniprot_sprot.pep.gz
-gunzip Pfam-A.hmm.gz
-makeblastdb -in uniprot_sprot.pep -dbtype prot
-hmmpress Pfam-A.hmm
+$TRINOTATE_HOME/admin/Build_Trinotate_Boilerplate_SQLite_db.pl  Trinotate
 ``` 
 
 
