@@ -339,6 +339,10 @@ Sureshan, S.C., Mohideen, H.S. & Ramya, M. Differential expression profiling of 
 
 https://bioinformaticsdotca.github.io/rnaseq_2018_tutorial6  
 
-https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Differential-Expression
+https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Differential-Expression  
+
+https://southgreenplatform.github.io/trainings/ouaga-NGS/rnaseqPractice/#practice-5  
+
+https://github.com/Coayala/npustulatus
 
 
