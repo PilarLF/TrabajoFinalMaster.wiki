@@ -251,7 +251,10 @@ Se ha escogido un 60% de su peso para la construcción del dendograma (buscar in
 <img src="https://github.com/PilarLF/TrabajoFinalMaster/blob/main/Imagenes/dendogram.png" width="60%" height="60%">
  
 
-## 7. Anotación funcional con Trinotate  
+## 7. Anotación funcional con Trinotate   
+
+<img src="https://github.com/PilarLF/TrabajoFinalMaster/blob/main/Imagenes/workflow1.png" width="50%" height="50%">
+
 ### 7.1 Identifiación de ORFs: Transdecoder  
 Trasndecoder permitirá identificar las ORFs presentes en las secuencias fasta de los transcritos. Para lanzar Transdecoder, se necesitan dos pasos:  
   - Identificar las ORFs  
