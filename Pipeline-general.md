@@ -1,6 +1,7 @@
 Visión general:
 
-<img src="https://github.com/PilarLF/TrabajoFinalMaster/blob/main/Imagenes/Captura%20de%20pantalla%20de%202022-04-07%2012-39-17.png?raw=true" width="90%">
+<img src="https://github.com/PilarLF/TrabajoFinalMaster/blob/main/Imagenes/Captura%20de%20pantalla%20de%202022-04-07%2012-39-17.png?raw=true" width="90%">  
+^Figura sacada de s1
 
 
 ## 1. Ensamblaje de novo con Trinity
@@ -253,7 +254,8 @@ Se ha escogido un 60% de su peso para la construcción del dendograma (buscar in
 
 ## 7. Anotación funcional con Trinotate   
 
-<img src="https://github.com/PilarLF/TrabajoFinalMaster/blob/main/Imagenes/workflow1.png" width="50%" height="50%">
+<img src="https://github.com/PilarLF/TrabajoFinalMaster/blob/main/Imagenes/workflow1.png" width="50%" height="50%">  
+Sacado de S2
 
 ### 7.1 Identifiación de ORFs: Transdecoder  
 Trasndecoder permitirá identificar las ORFs presentes en las secuencias fasta de los transcritos. Para lanzar Transdecoder, se necesitan dos pasos:  
@@ -317,10 +319,10 @@ QTLTNTLASIFGIVVEAGRARSLMNSPTITKQVNIAGSTVLAHSVCKVREHHTTPT*
  
 Haas, B., Papanicolaou, A., Yassour, M. et al. De novo transcript sequence reconstruction from RNA-seq using the Trinity platform for reference generation and analysis. Nat Protoc 8, 1494–1512 (2013). https://doi.org/10.1038/nprot.2013.084
 
-Montero-Mendieta et al. (2017), A practical guide to build de-novo assemblies for single tissues of non-model or-
+S2 Montero-Mendieta et al. (2017), A practical guide to build de-novo assemblies for single tissues of non-model or-
 ganisms: the example of a Neotropical frog. PeerJ 5:e3702; DOI 10.7717/peerj.3702  
 
-Venket Raghavan, Louis Kraft, Fantin Mesny, Linda Rigerte, A simple guide to de novo transcriptome assembly and annotation, Briefings in Bioinformatics, Volume 23, Issue 2, March 2022, bbab563, https://doi.org/10.1093/bib/bbab563
+S1 Venket Raghavan, Louis Kraft, Fantin Mesny, Linda Rigerte, A simple guide to de novo transcriptome assembly and annotation, Briefings in Bioinformatics, Volume 23, Issue 2, March 2022, bbab563, https://doi.org/10.1093/bib/bbab563
 
   - DEG analysis
 
