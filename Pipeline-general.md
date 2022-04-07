@@ -1,6 +1,6 @@
 Visión general:
 
-<img src="https://github.com/PilarLF/TrabajoFinalMaster/blob/main/Imagenes/asimpleguidetodenovoassemblyPipeline.png" width="90%">
+<img src="https://github.com/PilarLF/TrabajoFinalMaster/blob/main/Imagenes/Captura%20de%20pantalla%20de%202022-04-07%2012-39-17.png?raw=true" width="90%">
 
 
 ## 1. Ensamblaje de novo con Trinity
