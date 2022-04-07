@@ -335,3 +335,10 @@ gland transcriptome of the unique burying beetle Nicrophorus pustulatus (Coleopt
 
 Sureshan, S.C., Mohideen, H.S. & Ramya, M. Differential expression profiling of Oxycarenus laetus Kirby (Hemiptera: Lygaeidae) upon exposure to gossypol. Mol Biol Rep (2022). https://doi.org/10.1007/s11033-022-07322-3
 
+**Web tutorials**
+
+https://bioinformaticsdotca.github.io/rnaseq_2018_tutorial6  
+
+https://github.com/trinityrnaseq/trinityrnaseq/wiki/Trinity-Differential-Expression
+
+
