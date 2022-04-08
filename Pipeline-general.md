@@ -108,7 +108,16 @@ TRINITY_DN78516_c0_g1_i1	3	0	2	1	0	0	1
 ```
 Como vemos, está formada por valores int en su mayoría, que representan los números de fragmentos de RNA-Seq paired-end que se estiman que derivan de ese transcrito en cada una de las muestras. Aquellos valores que no son íntegros se deben a que hay reads que mapean varias veces (como por ejemplo en regiones de distintas isoformas). La matriz de conteos es la que usaremos para el **análisis de expresión diferencial**. 
 
-Ahora, veamos la salida de la matriz de expresión de valores normalizados --> me ha salido vacía.
+Ahora, veamos la salida de la matriz de expresión de valores normalizados (lo tengo en mi escritorio local),'kallisto.isoform.TMM.EXPR.matrix':
+
+```{bash}
+	kallisto-control-cg-rep1	kallisto-control-cg-rep2	kallisto-control-cg-rep3	kallisto-control-cg-rep4	kallisto-G2r-CG-rep1	kallisto-G2r-CG-rep4	kallisto-G2r-CG-rep3	kallisto-G2r-CG-rep2
+TRINITY_DN36380_c0_g1_i1	3.402	3.707	2.752	0.000	0.000	0.000	0.000	2.446
+TRINITY_DN22194_c3_g6_i1	106.821	12.410	18.766	1.340	3.863	14.803	15.893	25.812
+TRINITY_DN21012_c3_g10_i1	0.000	0.000	7.058	4.810	4.613	0.000	5.730	10.641
+TRINITY_DN8099_c0_g1_i1	0.520	2.320	0.846	1.120	2.557	0.763	3.590	0.737
+TRINITY_DN28129_c0_g1_i1	1.630	2.718	0.663	2.648	3.137	1.797	2.242	1.742
+``` 
 
 
 ## 5. Control de calidad de las muestras y las réplicas biológicas
