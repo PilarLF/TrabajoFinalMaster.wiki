@@ -333,6 +333,8 @@ cd Escritorio/TRINITY
 -db /home/pilofer/Descargas/Trinotate-Trinotate-v3.2.2/admin uniprot_sprot.pep -query Trinity.longest2.fasta -num_threads 8 -max_target_seqs 1 -outfmt 6 -evalue 1e-3 > swissprot.blastp.outfmt6
 ```
 
+cd Descargas/Trinotate-Trinotate-v3.2.2
+blastx -query ../../Escritorio/TRINITY/Trinity.longest2.fasta -db uniprot_sprot.pep -num_threads 8 -max_target_seqs 1 -outfmt 6 -evalue 1e-3 -out blastx.out 
 
 ***  
 **Referencias**   
