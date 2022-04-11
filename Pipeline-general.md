@@ -266,7 +266,7 @@ Se ha escogido un 60% de su peso para la construcción del dendograma (buscar in
 
 ## 7. Anotación funcional con Trinotate   
 
-La anotación funcional de los unigenes consiste en asignar información biológica relevante a las regiones codificantes del genoma, lo que nos permite describir y clasificar el contenido del transcriptoma de nuestro organismo de estudio. Esta anotación funcional se basa en la búsqueda por homología con BLAST, a fin de buscar secuencias proteicas homólogas en una base de datos de referencia (en nuestro caso, **SwissProt**), y en la recolección de información biológica relevante en otras fuentes como GO, KEGG o Pfam.  
+La anotación funcional de los unigenes consiste en asignar información biológica relevante a las regiones codificantes del genoma, lo que nos permite describir y clasificar el contenido del transcriptoma de nuestro organismo de estudio. Esta anotación funcional se basa en la búsqueda por homología con BLAST, a fin de buscar secuencias proteicas homólogas en una base de datos de referencia (en nuestro caso, **SwissProt**), y en la recolección de información biológica relevante en otras fuentes como GO, KEGG o Pfam.  Si estuviésemos trabajando con un organismo modelo, el BLAST+ se lanzaría contra el dataset de proteinas de referencia del propio organismo; como no es el caso, la búsqueda debe realizarse contra proteínas de especies próximas o, como hemos hecho, contra un dataset que contenga todas las proteínas conocidas, en nuestro caso, SwissProt (https://www.uniprot.org).  
   - El primer paso es identificar las regiones codificantes de proteinas mediante **Transdecoder**.  
   - 
 
@@ -340,7 +340,7 @@ cd Escritorio/TRINITY
 cd Descargas/Trinotate-Trinotate-v3.2.2
 blastx -query ../../Escritorio/TRINITY/Trinity.longest2.fasta -db uniprot_sprot.pep -num_threads 8 -max_target_seqs 1 -outfmt 6 -evalue 1e-3 -out blastx.out 
 
-'outfmt 6' indica el formato tabular del fichero de salida. Los encabezados de las columnas son:  
+-query es el input de nuestro transcriptoma (Trinity.fasta), -db es la base de datos de referencia, -evalue establece el umbral, -max_target_seqs informa del número de secuencias que desea obtenerse (1 para obtener como salida solo el mejor hit). También hemos indicado el número de CPU, pero es opcional.'outfmt 6' indica el formato tabular del fichero de salida. Los encabezados de las columnas son:  
 ```{bash}
 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore  
 
@@ -369,6 +369,11 @@ qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bits
  12.  bitscore    bit score
 ```   
 En la página https://www.metagenomics.wiki/tools/blast/blastn-output-format-6 hay más información sobre los comandos.  
+En https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7952955/pdf/BioProtoc-11-03-3912.pdf indican el uso del script "analyze_blastPlus_topHit_coverage.pl" de Trinity para obtener el **porcentaje de las mejores dianas de alineamiento**. Voy a probar a lanzarlo:  
+```{bash}
+./analyze_blastPlus_topHit_coverage.pl blastx.output Trinity.longest2.fasta uniprot_sprot.pep 
+``` 
+
 
 ***  
 **Referencias**   
