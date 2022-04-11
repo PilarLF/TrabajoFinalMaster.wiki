@@ -363,7 +363,8 @@ qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bits
  11.  evalue      expect value
 
  12.  bitscore    bit score
-``` 
+```   
+En la página https://www.metagenomics.wiki/tools/blast/blastn-output-format-6 hay más información sobre los comandos.  
 
 ***  
 **Referencias**   
