@@ -373,7 +373,7 @@ En https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7952955/pdf/BioProtoc-11-03-3912
 ```{bash}
 ./analyze_blastPlus_topHit_coverage.pl blastx.output Trinity.longest2.fasta uniprot_sprot.pep 
 ``` 
-
+Me ha salido este error justo:  https://github.com/trinityrnaseq/trinityrnaseq/issues/105  
 
 ***  
 **Referencias**   
