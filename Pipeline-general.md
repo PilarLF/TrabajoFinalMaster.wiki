@@ -336,6 +336,35 @@ cd Escritorio/TRINITY
 cd Descargas/Trinotate-Trinotate-v3.2.2
 blastx -query ../../Escritorio/TRINITY/Trinity.longest2.fasta -db uniprot_sprot.pep -num_threads 8 -max_target_seqs 1 -outfmt 6 -evalue 1e-3 -out blastx.out 
 
+'outfmt 6' indica el formato tabular del fichero de salida. Los encabezados de las columnas son:  
+```{bash}
+qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore  
+
+   1.  qseqid      query or source (e.g., gene) sequence id
+
+   2.  sseqid      subject  or target (e.g., reference genome) sequence id
+
+   3.  pident      percentage of identical matches
+
+   4.  length      alignment length (sequence overlap)
+
+   5.  mismatch    number of mismatches
+
+   6.  gapopen     number of gap openings
+
+   7.  qstart      start of alignment in query
+
+   8.  qend        end of alignment in query
+
+   9.  sstart      start of alignment in subject
+
+ 10.  send        end of alignment in subject
+
+ 11.  evalue      expect value
+
+ 12.  bitscore    bit score
+``` 
+
 ***  
 **Referencias**   
 
