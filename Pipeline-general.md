@@ -266,6 +266,10 @@ Se ha escogido un 60% de su peso para la construcción del dendograma (buscar in
 
 ## 7. Anotación funcional con Trinotate   
 
+La anotación funcional de los unigenes consiste en asignar información biológica relevante a las regiones codificantes del genoma, lo que nos permite describir y clasificar el contenido del transcriptoma de nuestro organismo de estudio. Esta anotación funcional se basa en la búsqueda por homología con BLAST, a fin de buscar secuencias proteicas homólogas en una base de datos de referencia (en nuestro caso, **SwissProt**), y en la recolección de información biológica relevante en otras fuentes como GO, KEGG o Pfam.  
+  - El primer paso es identificar las regiones codificantes de proteinas mediante **Transdecoder**.  
+  - 
+
 <img src="https://github.com/PilarLF/TrabajoFinalMaster/blob/main/Imagenes/workflow1.png" width="50%" height="50%">  
 Sacado de S2
 
