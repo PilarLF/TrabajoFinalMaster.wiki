@@ -374,6 +374,24 @@ En https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7952955/pdf/BioProtoc-11-03-3912
 ``` 
 Me ha salido este error justo:  https://github.com/trinityrnaseq/trinityrnaseq/issues/105  
 
+Solucionado:
+
+```{bash}
+./analyze_blastPlus_topHit_coverage.pl trinotate/blastx.out Trinity.longest2.fasta uniprot_sprot.pep 
+#hit_pct_cov_bin	count_in_bin	>bin_below
+100	2864	2864
+90	1029	3893
+80	700	4593
+70	649	5242
+60	688	5930
+50	769	6699
+40	1002	7701
+30	1425	9126
+20	2174	11300
+10	1589	12889
+
+```
+
 #### 7.2.2 Preparación de la anotación funcional con Trinotate
 Cargamos nuestro Trinotate.sqlite, que contiene las bases de datos eggNOG/GO/KEGG, PFAM, SwissProt asociado en un solo archivo. 
 
