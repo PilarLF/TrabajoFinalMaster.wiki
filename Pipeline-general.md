@@ -391,6 +391,7 @@ Solucionado:
 10	1589	12889
 
 ```
+analyze_blastPlus_topHit_coverage.pl: summarize the blast results, and check the how many full length proteins are covered in the assembly.
 
 #### 7.2.2 Preparación de la anotación funcional con Trinotate
 Cargamos nuestro Trinotate.sqlite, que contiene las bases de datos eggNOG/GO/KEGG, PFAM, SwissProt asociado en un solo archivo. 
