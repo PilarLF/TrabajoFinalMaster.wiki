@@ -333,12 +333,11 @@ $TRINOTATE_HOME/admin/Build_Trinotate_Boilerplate_SQLite_db.pl  Trinotate
 ``` 
 
 ```{bash}
-cd Escritorio/TRINITY
--db /home/pilofer/Descargas/Trinotate-Trinotate-v3.2.2/admin uniprot_sprot.pep -query Trinity.longest2.fasta -num_threads 8 -max_target_seqs 1 -outfmt 6 -evalue 1e-3 > swissprot.blastp.outfmt6
-```
-
+#Lanzado desde el servidor por cuestión de memoria consumida y tiempo de cómputo, inviable en mi pc.
 cd Descargas/Trinotate-Trinotate-v3.2.2
 blastx -query ../../Escritorio/TRINITY/Trinity.longest2.fasta -db uniprot_sprot.pep -num_threads 8 -max_target_seqs 1 -outfmt 6 -evalue 1e-3 -out blastx.out 
+blastp -query ../../Escritorio/TRINITY/Trinity.longest2.fasta.transdecoder.pep -db uniprot_sprot.pep -num_threads 8 -max_target_seqs 1 -outfmt 6 -evalue 1e-3 -out blastp.out 
+```
 
 -query es el input de nuestro transcriptoma (Trinity.fasta), -db es la base de datos de referencia, -evalue establece el umbral, -max_target_seqs informa del número de secuencias que desea obtenerse (1 para obtener como salida solo el mejor hit). También hemos indicado el número de CPU, pero es opcional.'outfmt 6' indica el formato tabular del fichero de salida. Los encabezados de las columnas son:  
 ```{bash}
@@ -374,6 +373,9 @@ En https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7952955/pdf/BioProtoc-11-03-3912
 ./analyze_blastPlus_topHit_coverage.pl blastx.output Trinity.longest2.fasta uniprot_sprot.pep 
 ``` 
 Me ha salido este error justo:  https://github.com/trinityrnaseq/trinityrnaseq/issues/105  
+
+#### 7.2.2 Preparación de la anotación funcional con Trinotate
+Cargamos nuestro Trinotate.sqlite, que contiene las bases de datos eggNOG/GO/KEGG, PFAM, SwissProt asociado en un solo archivo. 
 
 ***  
 **Referencias**   
