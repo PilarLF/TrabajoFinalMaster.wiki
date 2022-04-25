@@ -393,8 +393,31 @@ Solucionado:
 ```
 analyze_blastPlus_topHit_coverage.pl: summarize the blast results, and check the how many full length proteins are covered in the assembly.
 
-#### 7.2.2 Preparación de la anotación funcional con Trinotate
+Usando nuestras secuencias codificantes de proteínas, podemos lanzar una búsqueda HMMER contra la base Pfam, e identificar dominios conservados que pueden ser indicativos de una determinada función. Nota* para que funcione, necesitamos tener el archivo Pfam-A.hmm y los archivos de extensión .h3* generados en los pasos de instalación y preparación de las bases de datos previos (el enlace con las directrices que seguí deben estar por aquí). Cuidado, aún usando 32 cores, tarda bastantes horas. 
+ 
+```{bash}
+cd Trinity/trinity_prueba2/trinity2/blast
+hmmscan --cpu 32 --domtblout TrinotatePFAM.out Pfam-A.hmm 
+ Trinity.fasta.transdecoder.pep
+``` 
+
+#### 7.2.2 Preparación de la anotación funcional con Trinotate  
+Ver la wiki de Trinotate para info.  
 Cargamos nuestro Trinotate.sqlite, que contiene las bases de datos eggNOG/GO/KEGG, PFAM, SwissProt asociado en un solo archivo. 
+
+```{bash}
+##Hecho desde el servidor
+cd Trinity/trinity_prueba2/trinity2/blast
+Trinotate Trinotate.sqlite init --gene_trans_map Trinity.fasta.gene_trans_map --transcript_fasta Trinity.longest2.fasta --transdecoder_pep Trinity.longest2.fasta.transdecoder.pep
+
+#Load the various outputs generated earlier: 
+Trinotate Trinotate.sqlite LOAD_swissprot_blastx blastx.out
+
+Trinotate Trinotate.sqlite LOAD_swissprot_blastp blastp.out
+
+Trinotate Trinotate.sqlite LOAD_pfam TrinotatePFAM.out
+
+``` 
 
 ***  
 **Referencias**   
