@@ -419,6 +419,18 @@ Trinotate Trinotate.sqlite LOAD_pfam TrinotatePFAM.out
 
 ``` 
 
+Generamos el Trinotate.xls final:
+
+```{bash}
+Trinotate Trinotate.sqlite report > Trinotate.xls
+```
+A continuación entra el turno de cargar el resto de datos y preparar Trinotate.web para poder ver los datos de forma interactiva. Yo he lanzado esto pero de momento me insulta:
+
+```{bash}
+ perl import_expression_and_DE_results.pl --sqlite Trinotate.sqlite --transcript_mode --samples_file samples_described.txt --count_matrix ../kallisto.isoform.counts.matrix  --fpkm_matrix ../kallisto.isoform.TMM.EXPR.matrix 
+
+``` 
+
 ***  
 **Referencias**   
 
