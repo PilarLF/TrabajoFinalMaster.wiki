@@ -447,12 +447,29 @@ Done processing, writing output.
 Finished.
 
 ```  
-Se ha generado el fichero con las anotaciones GO para cada transcript id. De esta forma, ahora tengo los términos go asociados a cada transcrito: 
+*Se ha generado el fichero con las anotaciones GO para cada transcript id. De esta forma, ahora tengo los términos go asociados a cada transcrito: 
 
 ```{bash}
 cat edgeR.92055.dir/kallisto.isoform.counts.matrix.case_vs_control.edgeR.DE_results.P1e-3_C2.case-UP.subset | cut -f 1,3 > genes.lengths.txt
 
+```*
+
+Tras obtener las anotaciones GO para cada transcrito, se obtienen mediante un codigo de Trinity la **longitud** de cada transcrito: 
+```{bash}
+cd Escritorio/TRINITY
+perl fasta_seq_length.pl Trinity.longest2.fasta > Trinity.seqLength
 ```
+Este aspecto es necesario (para más info a la wiki de Trinotate o https://github.com/trinityrnaseq/BerlinTrinityWorkshop2017/wiki/functional_enrichment). El fichero generado tiene este aspecto:
+```{bash}
+#fasta_entry	length
+TRINITY_DN22155_c1_g1_i2	29259
+TRINITY_DN21581_c0_g1_i3	26802
+TRINITY_DN20507_c1_g1_i6	25573
+TRINITY_DN20078_c0_g1_i8	23694
+```
+De esta forma se puede lanzar GOseq de acuerdo a valores umbrales establecidos anteriormente:
+
+
 ***  
 **Referencias**   
 
