@@ -429,8 +429,30 @@ A continuación entra el turno de cargar el resto de datos y preparar Trinotate.
 ```{bash}
  perl import_expression_and_DE_results.pl --sqlite Trinotate.sqlite --transcript_mode --samples_file samples_described.txt --count_matrix ../kallisto.isoform.counts.matrix  --fpkm_matrix ../kallisto.isoform.TMM.EXPR.matrix 
 
-``` 
+```
+Aún así, se supone que los resultados de la anotación ya se encuentran en el excel, por lo que decido seguir con los pasos posteriores. 
 
+```{bash}
+#Lanzado desde mi ordenador: 
+ perl ../../Descargas/Trinotate-Trinotate-v3.2.2/util/extract_GO_assignments_from_Trinotate_xls.pl --Trinotate_xls Trinotate.xls -G --include_ancestral_terms > go_annotations.txt
+Total transcript entries: 123846
+-leveraging columns for GO: [gene_ontology_BLASTX, gene_ontology_BLASTP, gene_ontology_Pfam]
+-including ancestral terms in report.
+-init GO_DAG
+Found obo: /home/pilofer/Descargas/Trinotate-Trinotate-v3.2.2/util/../PerlLib/obo/go-basic.obo.gz
+[99.32] processed.      
+
+Done processing, writing output.
+
+Finished.
+
+```  
+Se ha generado el fichero con las anotaciones GO para cada transcript id. 
+
+```{bash}
+cat edgeR.92055.dir/kallisto.isoform.counts.matrix.case_vs_control.edgeR.DE_results.P1e-3_C2.case-UP.subset | cut -f 1,3 > genes.lengths.txt
+
+```
 ***  
 **Referencias**   
 
