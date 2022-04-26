@@ -484,3 +484,5 @@ https://github.com/Coayala/npustulatus
 https://southgreenplatform.github.io/trainings/ouaga-NGS/rnaseqPractice/#practice-5    
 https://bioinformaticsworkbook.org/dataAnalysis/RNA-Seq/annotating-transcripts.html#gsc.tab=0
 
+protocolo bien explicado: https://genpipes.readthedocs.io/en/latest/user_guide/pipelines/gp_rnaseq_denovo.html#pipeline-schema 
+
