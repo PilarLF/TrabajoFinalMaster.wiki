@@ -447,7 +447,7 @@ Done processing, writing output.
 Finished.
 
 ```  
-Se ha generado el fichero con las anotaciones GO para cada transcript id. 
+Se ha generado el fichero con las anotaciones GO para cada transcript id. De esta forma, ahora tengo los términos go asociados a cada transcrito: 
 
 ```{bash}
 cat edgeR.92055.dir/kallisto.isoform.counts.matrix.case_vs_control.edgeR.DE_results.P1e-3_C2.case-UP.subset | cut -f 1,3 > genes.lengths.txt
