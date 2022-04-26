@@ -469,6 +469,7 @@ TRINITY_DN20078_c0_g1_i8	23694
 ```
 De esta forma se puede lanzar GOseq de acuerdo a valores umbrales establecidos anteriormente:
 
+Según https://rjegr.github.io/Transcriptomics/markdown/trinotate.html, hay un paquete de R, **trinotateR** que automatiza la visualización de los resultados de Trinotate.xls. 
 
 ***  
 **Referencias**   
