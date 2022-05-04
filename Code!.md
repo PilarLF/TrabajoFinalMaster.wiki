@@ -94,5 +94,10 @@ Trinotate Trinotate.sqlite report > Trinotate.xls
 
 # run GOseq on those transcripts that were defined as differentially expressed according to our earlier thresholds
  cd edgeR.92055.dir
-perl /usr/lib/trinityrnaseq/Analysis/DifferentialExpression/analyze_diff_expr.pl --matrix ../kallisto.isoform.TMM.EXPR.matrix --samples ../samples_described.txt -P 1e-3 -C 2 --examine_GO_enrichment --GO_annot ../Trinotate.go --gene_lengths ../Trinity.seq3Lengths
+perl /usr/lib/trinityrnaseq/Analysis/DifferentialExpression/analyze_diff_expr.pl 
+--matrix ../kallisto.isoform.TMM.EXPR.matrix 
+--samples ../samples_described.txt -P 1e-3 -C 2 
+--examine_GO_enrichment -
+-GO_annot ../Trinotate.go 
+--gene_lengths ../Trinity.seq3Lengths
 ```
