@@ -28,7 +28,7 @@ Esto significa que 3391 proteínas cubiertas por al menos el 90% en su longitud.
 ```{bash}
 Lo mismo para Trinity.longest2.fasta
 ~/Escritorio/TRINITY$ perl /home/pilofer/Descargas//trinityrnaseq-v2.14.0.FULL/trinityrnaseq-v2.14.0/util/analyze_blastPlus_topHit_coverage.pl trinotate/blastx.out Trinity.longest2.fasta tophit/uniprot_sprot.pep
-```
+
 
 #hit_pct_cov_bin	count_in_bin	>bin_below
 100	2864	2864
@@ -41,6 +41,7 @@ Lo mismo para Trinity.longest2.fasta
 30	1425	9126
 20	2174	11300
 10	1589	12889
+```
 
 ### HISAT2
 ```{bash}
