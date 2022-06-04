@@ -9,7 +9,7 @@ spades -1 reads.ALL.prueba.left.fq.gz.PwU.qtrim.fq -2 reads.ALL.prueba.right.fq.
 ```{bash}
 ~/Escritorio/TRINITY/tophit$ perl /home/pilofer/Descargas//trinityrnaseq-v2.14.0.FULL/trinityrnaseq-v2.14.0/util/analyze_blastPlus_topHit_coverage.pl blast_scaffolds.out scaffolds.fasta uniprot_sprot.pep
 
-```
+
 Resultado:
 #hit_pct_cov_bin	count_in_bin	>bin_below
 100	3391	3391
@@ -22,7 +22,7 @@ Resultado:
 30	1864	11578
 20	2413	13991
 10	1520	15511
-
+```
 Esto significa que 3391 proteínas cubiertas por al menos el 90% en su longitud. 
 
 ```{bash}
@@ -41,6 +41,28 @@ Lo mismo para Trinity.longest2.fasta
 30	1425	9126
 20	2174	11300
 10	1589	12889
+
+### HISAT2
+```{bash}
+cd Trinity/trinity_prueba2/trinity3
+(base) [pilar@franklin trinity3]$ hisat2 -p 64 -q --no-unal -k 20 -x trinity_btindex2 -1 FILE_file/borrar/left2.fastq -2 FILE_file/borrar/right2.fastq -S output263_ht.sam
+
+
+183644372 reads; of these:
+  183644372 (100.00%) were paired; of these:
+    27973815 (15.23%) aligned concordantly 0 times
+    125162368 (68.15%) aligned concordantly exactly 1 time
+    30508189 (16.61%) aligned concordantly >1 times
+    ----
+    27973815 pairs aligned concordantly 0 times; of these:
+      1048032 (3.75%) aligned discordantly 1 time
+    ----
+    26925783 pairs aligned 0 times concordantly or discordantly; of these:
+      53851566 mates make up the pairs; of these:
+        40781410 (75.73%) aligned 0 times
+        10378148 (19.27%) aligned exactly 1 time
+        2692008 (5.00%) aligned >1 times
+```
 
 ## Annotation
 ### BLAST
